@@ -8,7 +8,10 @@ https://fonts.google.com/?query=rochester
 #### Will be used on splash page for the ** and **
 
 # Inspiration for splash page
-![snipsite](https://user-images.githubusercontent.com/94711072/232665863-dd3110c1-f668-46e6-a9bc-c8e02cc25f2b.png)
+![snipsite](https://user-images.githubusercontent.com/94711072/232665863-dd3110c1-f668-46e6-a9bc-c8e0
+![header](https://user-images.githubusercontent.com/94711072/232668563-e9bf5ec8-5d05-4c5b-8afb-32609e979900.png)
+2cc25f2b.png)
+## use a header like this, top is inspired by top header by this
 #### reviews breweries logo home logout --logged in
 #### reviews breweries logo login signup --logged out
 
