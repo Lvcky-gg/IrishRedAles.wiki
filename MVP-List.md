@@ -17,14 +17,14 @@
 * Create a like for a brewery or review
 * Delete a like for a brewery or review
 
-#Google maps
+# Google maps
 * Find a brewery on the map
 
-#BONUS:: Search
+# BONUS:: Search
 * Find a brewery by name
 * Find a user by name
 
-#BONUS:: Comment
+# BONUS:: Comment
 * Get all comments for a review
 * Get specific comment for review
 * Edit comment
