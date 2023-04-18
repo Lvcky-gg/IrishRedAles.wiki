@@ -1,7 +1,11 @@
 ## Font Ideas
 ### https://fonts.google.com/specimen/Rye?query=rye
+#### Will be used on splash page
 ### https://fonts.google.com/specimen/Sevillana?query=sevil
 ### https://fonts.google.com/specimen/Sail?query=sail
+### https://fonts.google.com/?query=six+caps
+https://fonts.google.com/?query=rochester
+#### Will be used on splash page for the ** and **
 
 # Inspiration for splash page
 ![snipsite](https://user-images.githubusercontent.com/94711072/232665863-dd3110c1-f668-46e6-a9bc-c8e02cc25f2b.png)
