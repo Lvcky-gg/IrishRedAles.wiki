@@ -1,3 +1,5 @@
+# Name: Irish Red Ales
+# Slogan: Brews & Reviews
 ## Font Ideas
 ### https://fonts.google.com/specimen/Rye?query=rye
 #### Will be used on splash page
