@@ -19,6 +19,7 @@
 ### As an authenticated user I should be able to...
 #### I should be able to delete a brewery only if I made the brewery. There will be a button to edit it on the specific brewery page.
 ### As an unauthenticated user I should be able to...
+#### I can do nothing
 
 
 # Reveiws
