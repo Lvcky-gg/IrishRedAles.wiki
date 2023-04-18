@@ -13,6 +13,8 @@ https://fonts.google.com/?query=rochester
 #### reviews breweries logo login signup --logged out
 
 ## Replace pink with orange
+
+## Draw Heavily from yelp
  
 # Logo
 ![086f9e39-3d3b-431d-b928-a129c3901f2d-profile_image-300x300](https://user-images.githubusercontent.com/94711072/232665901-2049156a-d46c-42c9-b249-ff071d546e74.png)
