@@ -1,5 +1,5 @@
 ![image](https://user-images.githubusercontent.com/94711072/232951073-edf252c8-da9b-47fc-884c-f720d4a2f218.png)
-(https://dbdiagram.io/d/643f4e7b6b31947051d2def1)
+https://dbdiagram.io/d/643f4e7b6b31947051d2def1
 ```
 table user {
   id int
