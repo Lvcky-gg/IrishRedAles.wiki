@@ -11,6 +11,7 @@
 ### As an authenticated user I should be able to...
 * I can make a brewery from an add a brewery button
 * It will take me to the make a brewery page. It will add a title, description, and location here.
+* I don't have to know the location, a geocoding API will handle this =)
 ### As an unauthenticated user I should be able to...
 * I can do nothing
 ## PUT
