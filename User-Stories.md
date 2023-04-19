@@ -1,18 +1,22 @@
 # Breweries 
 ## GET
 ### As an authenticated user I should be able to...
-* See a specific breweery, and its respective page. I should also see a list of breweries and a map. I should be able to navigate to a specified brewery from either
+* See a specific brewery, and its respective page. I should also see a list of breweries and a map. I should be able to navigate to a specified brewery from either
+* On it's specific page it has its primary photo on top; then a holder for add review, add a photo, see all photos; then it has a sort review by score and review cards
 ### As an unauthenticated user I should be able to...
-* See a specific breweery, and its respective page. I should also see a list of breweries and a map. I should be able to navigate to a specified brewery from either
+* See a specific brewery, and its respective page. I should also see a list of breweries and a map. I should be able to navigate to a specified brewery from either
+* On it's specific page it has its primary photo on top; then a holder for add review, add a photo, see all photos; then it has a sort review by score and review cards
 
 ## POST
 ### As an authenticated user I should be able to...
 * I can make a brewery from an add a brewery button
+* It will take me to the make a brewery page. It will add a title, description, and location here.
 ### As an unauthenticated user I should be able to...
 * I can do nothing
 ## PUT
 ### As an authenticated user I should be able to...
-#### I should be able to edit a brewery only if I made the brewery. There will be a button to edit it on the specific brewery page.
+* I should be able to edit a brewery only if I made the brewery. There will be a button to edit it on the specific brewery page.
+* It will take me to the edit a brewery page. It will add a title, description, and location here.
 ### As an unauthenticated user I should be able to...
 * I can do nothing
 ## DELETE
@@ -22,15 +26,24 @@
 * I can do nothing
 
 
-# Reveiws
+# Reviews
 ## GET
 ### As an authenticated user I should be able to...
 * From the brewery specific page I can see all reviews on the brewery. I can see the latest on the homepage
+* They display as 1-5 as stars and have the review below.
+* Example 5 start: John O. Said lorem ipsum....
+* Homepage reviews are on cards. They have the stars on top and review below. They also display the brewery photo to the left.
 ### As an unauthenticated user I should be able to...
 * From the brewery specific page I can see all reviews on the brewery. I can see the latest on the homepage
+* They display as 1-5 as stars and have the review below.
+* Example 5 stars: John O. Said lorem ipsum....
+* Homepage reviews are on cards. They have the stars on top and review below. They also display the brewery photo to the left.
+
 ## POST
 ### As an authenticated user I should be able to...
 * From the brewery homepage I can add a review. There will be  a button for it that opens a page.
+* I should be able to select 1-5 in stars to create this. 
+* Then I can type in to say what I want about it.
 ### As an unauthenticated user I should be able to...
 * I can do nothing
 ## PUT
@@ -64,9 +77,9 @@
 # Maps
 ## GET
 ### As an authenticated user I should be able to...
-* On the all brewery page there is a map that has arrows. If i press an arrow it focuses that brewery in the side bar.
+* On the all brewery page there is a map that has arrows. If i press an arrow it brings me to the specific Brewery page
 ### As an unauthenticated user I should be able to...
-* On the all brewery page there is a map that has arrows. If i press an arrow it focuses that brewery in the side bar.
+* On the all brewery page there is a map that has arrows. If i press an arrow it brings me to the specific Brewery page
 ## POST
 ### As an authenticated user I should be able to...
 * Upon creating a brewery I can add it to the map
