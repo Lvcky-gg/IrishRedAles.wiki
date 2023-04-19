@@ -92,8 +92,8 @@ Logs in a current user with valid email address and returns the current user's i
 
 ```json
     {
-      "credential": "lvcky@lvcky.com",
-      "password": "string"
+      "credential": "example@example.com",
+      "password": "password"
     }
 ```
 
