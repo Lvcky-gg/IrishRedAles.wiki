@@ -1,3 +1,268 @@
+# API Routes
+
+## User Authentication and Authorization
+
+### Authentication
+
+All endpoints that require a logged-in user.
+
+- Request: endpoints that require authentication
+- Error Response: Require authentication
+
+  - Status Code: 401
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+```json
+    {
+      "message": "Authentication required",
+      "statusCode": 401
+    }
+```
+
+### Authorization
+
+All endpoints that require authentication and the current user does not have the
+correct role(s) or permission(s).
+
+- Request: endpoints that require proper authorization
+- Error Response:
+
+  - Status Code: 403
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+```json
+    {
+      "message": "Forbidden",
+      "statusCode": 403
+    }
+```
+
+### Get the current logged in user
+
+Returns the information about the current user that is logged in.
+
+- Require Authentication: true
+- Request
+
+  - Method: Get
+  - URL: /api/session
+  - Body: none
+
+- Successful Response when there is a logged in user
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+````json
+    {
+   "user": {
+        "id": 1,
+         "firstName":"John",
+         "lastName":"O'Donnell",
+         "userName":"lvcky",
+         "email":"example@example.com",
+         "password":"password",
+        "createdAt": "datetime",
+        "updatedAt": "datetime"
+      }
+    }
+
+````
+
+### Log in a user
+
+Logs in a current user with valid email address and returns the current user's information.
+
+- Require Authentication: false
+- Request
+
+  - Method:POST
+  - URL: /api/session
+  - Headers:
+
+    - Content-Type: application/json
+
+  - Body:
+
+```json
+    {
+      "credential": "lvcky@lvcky.com",
+      "password": "string"
+    }
+```
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+```json
+    {
+      "user": {
+        "id": 1,
+         "firstName":"John",
+         "lastName":"O'Donnell",
+         "userName":"lvcky",
+         "email":"example@example.com",
+         "password":"password",
+        "createdAt": "datetime",
+        "updatedAt": "datetime"
+      }
+    }
+```
+
+- Error Response: Invalid email
+- Status Code: 401
+
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Invalid email",
+      "statusCode": 401
+    }
+    ```
+
+- Error response: Body validation errors
+
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Validation error",
+      "statusCode": 400,
+      "errors": ["Email is required", "Password is required"]
+    }
+    ```
+
+### Sign up a user
+
+Creates a new user, logs them in as the current user, and returns the current
+user's information.
+
+- Require Authentication: false
+- Request
+
+  - Method: Post
+  - URL: /api/users
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+```json
+    {
+      "firstName":"John",
+      "lastName":"O'Donnell",
+      "userName":"lvcky",
+      "email":"example@example.com",
+      "password":"password"
+    }
+```
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+```json
+    {
+      "user": {
+        "id": 1,
+         "firstName":"John",
+         "lastName":"O'Donnell",
+         "userName":"lvcky",
+         "email":"example@example.com",
+         "password":"password",
+        "createdAt": "datetime",
+        "updatedAt": "datetime"
+      }
+    }
+```
+
+- Error response: User already exists with the specified email
+
+  - Status Code: 403
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+```json
+    {
+      "message": "User already exists",
+      "statusCode": 403,
+      "errors": ["User with that email already exists"]
+    }
+```
+
+- Error response: User already exists with the specified username
+
+  - Status Code: 403
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "User already exists",
+      "statusCode": 403,
+      "errors": ["User with that username already exists"]
+    }
+    ```
+
+- Error response: Body validation errors
+
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Validation error",
+      "statusCode": 400,
+      "errors": ["Invalid email", "Username is required", "Email is required"]
+    }
+    ```
+
+### Logs out a user
+
+- Require Authentication: true
+- Request
+
+  - Method: Delete
+  - URL: /api/session
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+```json
+    {
+      "message": "User logged out"
+    }
+```
+
+
+
 # REVIEWS
 ## Get all Reviews
 ### Method: GET
