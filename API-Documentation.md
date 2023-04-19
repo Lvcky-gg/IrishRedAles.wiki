@@ -6,7 +6,7 @@
 -Body: none
 
 - Successful Response
-** Status: 200
+   - Status: 200
 
 
 ## Get a Specific Review
