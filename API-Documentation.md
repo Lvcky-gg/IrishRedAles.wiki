@@ -101,6 +101,11 @@
       "updatedAt":11-11-2021
 }
 ```
+- Error User Not logged in
+   - status: 403
+```json
+   {"message":"You must be logged in to complete this action"}
+```
 
 ## Edit Review Specified by ID
 ### Method: PUT
