@@ -3,7 +3,7 @@
 ### Method: GET
 - requires authentication: false
 - URL: /api/reviews
--Body: none
+- Body: none
 
 - Successful Response
    - Status: 200
