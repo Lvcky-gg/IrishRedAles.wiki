@@ -53,7 +53,8 @@
 - Successful Response
    - Status: 200
    - Headers: application/json
-   -Body:none
+   - Request Body: none
+- Response Body
 ```json
 {
       "id":1,
@@ -77,7 +78,7 @@
 ## Create a Review
 ### Method: POST
 - requires authentication: true
--URL /api/reviews
+- URL /api/reviews
 - Successful Response
    - Status: 200
    - Headers: application/json
@@ -90,7 +91,11 @@
 - Successful Response
    - Status: 200
    - Headers: application/json
-   -Body:
+   -Request Body:
+- Response:
+```json 
+ {
+ }
 
 ## Delete Review Specified By ID
 ### Method:  DELETE
@@ -109,7 +114,43 @@
 - Successful Response
    - Status: 200
    - Headers: application/json
-   -Body:
+   -Request Body: none
+- Response Body:
+```json
+{
+   "breweries":[{
+      "id":1,
+      "ownerId":1,
+      "name":"Earth Rider",
+      "description":"Wisconsin's Best",
+      "addressLineOne":"111 example rd",
+      "zip":"55811",
+      "state":"Minnestota",
+      "country":"United States",
+      "rating":4,
+      "lat":-77.777,
+      "lng":77.777,
+      "createdAt":11-11-2021,
+      "updatedAt":11-11-2021
+   },{
+      "id":2,
+      "ownerId":1,
+      "name":"Earth Rider",
+      "description":"Wisconsin's Best",
+      "addressLineOne":"111 example rd",
+      "zip":"55811",
+      "state":"Minnestota",
+      "country":"United States",
+      "rating":4,
+      "lat":-77.777,
+      "lng":77.777,
+      "createdAt":11-11-2021,
+      "updatedAt":11-11-2021
+   },
+]
+}
+```
+
 
 ## Get a Specific Brewery
 ### Method: GET
