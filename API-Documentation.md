@@ -6,6 +6,8 @@
 -Body: none
 
 - Successful Response
+* Status: 200
+
 
 ## Get a Specific Review
 ### Method: GET
