@@ -106,6 +106,13 @@
 ```json
    {"message":"You must be logged in to complete this action"}
 ```
+- Error Attempted to post review to nonexistent brewery
+   - Status:404
+```json
+{
+   "message":"Brewery does not exist"
+}
+```
 
 ## Edit Review Specified by ID
 ### Method: PUT
