@@ -124,10 +124,37 @@
    - Status: 200
    - Headers: application/json
    -Request Body:
-- Response:
-```json 
- {
- }
+```json
+   {
+       "rating":4,
+      "description": "this place is great"
+   }
+```
+   - Response Body: 
+```json
+{
+      "id":1,
+      "ownerId":1
+      "breweryId":1
+      "rating":4,
+      "description": "this place is great",
+      "createdAt":11-11-2021,
+      "updatedAt":11-11-2021
+}
+```
+- Error User Not logged in
+   - status: 403
+```json
+   {
+   "message":"You must be logged in to complete this action"
+   }
+```
+- Error Attempted to edit review to non-existent brewery
+   - Status: 404
+```json
+{
+   "message":"Brewery does not exist"
+}
 ```
 
 ## Delete Review Specified By ID
@@ -137,7 +164,27 @@
 - Successful Response
    - Status: 200
    - Headers: application/json
-   -Body:
+   -Request Body: none
+   -Response Body:
+```json
+{
+   "message":"successfully deleted"
+}
+```
+- Error User Not logged in
+   - status: 403
+```json
+   {
+   "message":"You must be logged in to complete this action"
+   }
+```
+- Error Attempted to delete review to non-existent brewery
+   - Status: 404
+```json
+{
+   "message":"Brewery does not exist"
+}
+```
 
 # Breweries
 ## Get all Breweries
@@ -165,7 +212,24 @@
       "lat":-77.777,
       "lng":77.777,
       "createdAt":11-11-2021,
-      "updatedAt":11-11-2021
+      "updatedAt":11-11-2021,
+      "reviews":[{
+         "id":1,
+         "ownerId":1
+         "breweryId":1
+         "rating":3,
+         "description": "this place is great!",
+         "createdAt":11-11-2021,
+         "updatedAt":11-11-2021},
+      {
+         "id":2,
+         "ownerId":1
+         "breweryId":1
+         "rating":3,
+         "description": "this place is great!",
+         "createdAt":11-11-2021,
+         "updatedAt":11-11-2021
+      }]
    },{
       "id":2,
       "ownerId":1,
@@ -179,7 +243,24 @@
       "lat":-77.777,
       "lng":77.777,
       "createdAt":11-11-2021,
-      "updatedAt":11-11-2021
+      "updatedAt":11-11-2021,
+            "reviews":[{
+         "id":3,
+         "ownerId":1,
+         "breweryId":2,
+         "rating":3,
+         "description": "this place is great!",
+         "createdAt":11-11-2021,
+         "updatedAt":11-11-2021},
+      {
+         "id":4,
+         "ownerId":1,
+         "breweryId":2,
+         "rating":3,
+         "description": "this place is great!",
+         "createdAt":11-11-2021,
+         "updatedAt":11-11-2021
+      }]
    },
 ]
 }
@@ -193,7 +274,43 @@
 - Successful Response
    - Status: 200
    - Headers: application/json
-   -Body:
+   -Request Body:none
+- Response:
+```json
+{
+      "id":2,
+      "ownerId":1,
+      "name":"Earth Rider",
+      "description":"Wisconsin's Best",
+      "addressLineOne":"111 example rd",
+      "zip":"55811",
+      "state":"Minnestota",
+      "country":"United States",
+      "rating":4,
+      "lat":-77.777,
+      "lng":77.777,
+      "createdAt":11-11-2021,
+      "updatedAt":11-11-2021,
+      "reviews":[{
+         "id":3,
+         "ownerId":1
+         "breweryId":2,
+         "rating":3,
+         "description": "this place is great!",
+         "createdAt":11-11-2021,
+         "updatedAt":11-11-2021},
+      {
+         "id":4,
+         "ownerId":1
+         "breweryId":2,
+         "rating":3,
+         "description": "this place is great!",
+         "createdAt":11-11-2021,
+         "updatedAt":11-11-2021
+      }]
+   }
+```
+
 
 ## Create a Brewery
 ### Method: POST
@@ -202,7 +319,44 @@
 - Successful Response
    - Status: 200
    - Headers: application/json
-   -Body:
+   -Request Body:
+```json
+{
+      "name":"Earth Rider",
+      "description":"Wisconsin's Best",
+      "addressLineOne":"111 example rd",
+      "zip":"55811",
+      "state":"Minnestota",
+      "country":"United States"
+}
+```
+- Response body
+```json
+{
+      "id":2,
+      "ownerId":1,
+      "name":"Earth Rider",
+      "description":"Wisconsin's Best",
+      "addressLineOne":"111 example rd",
+      "zip":"55811",
+      "state":"Minnestota",
+      "country":"United States",
+      "rating":4,
+      "lat":-77.777,
+      "lng":77.777,
+      "createdAt":11-11-2021,
+      "updatedAt":11-11-2021,
+}
+```
+- Error User Not logged in
+   - status: 403
+```json
+   {
+   "message":"You must be logged in to complete this action"
+   }
+```
+
+
 
 ## Edit Brewery Specified by ID
 ### Method: PUT
@@ -211,7 +365,49 @@
 - Successful Response
    - Status: 200
    - Headers: application/json
-   -Body:
+   -Request Body:
+```json
+{
+      "name":"Earth Rider",
+      "description":"Wisconsin's Best",
+      "addressLineOne":"111 example rd",
+      "zip":"55811",
+      "state":"Minnestota",
+      "country":"United States"
+}
+```
+- Response body
+```json
+{
+      "id":2,
+      "ownerId":1,
+      "name":"Earth Rider",
+      "description":"Wisconsin's Best",
+      "addressLineOne":"111 example rd",
+      "zip":"55811",
+      "state":"Minnestota",
+      "country":"United States",
+      "rating":4,
+      "lat":-77.777,
+      "lng":77.777,
+      "createdAt":11-11-2021,
+      "updatedAt":11-11-2021,
+}
+```
+- Error User Not logged in
+   - status: 403
+```json
+   {
+   "message":"You must be logged in to complete this action"
+   }
+```
+- Error Attempted to edit non-existent brewery
+   - Status: 404
+```json
+{
+   "message":"Brewery does not exist"
+}
+```
 
 ## Delete Brewery Specified By ID
 ### Method:  DELETE
@@ -220,7 +416,27 @@
 - Successful Response
    - Status: 200
    - Headers: application/json
-   -Body:
+   -Request Body: none
+- Response Body:
+```json
+{
+   "message":"successfully deleted"
+}
+```
+- Error User Not logged in
+   - status: 403
+```json
+   {
+   "message":"You must be logged in to complete this action"
+   }
+```
+- Error Attempted to delete non-existent brewery
+   - Status: 404
+```json
+{
+   "message":"Brewery does not exist"
+}
+```
 
 # Brewery Likes
 ## Get all likes for a brewery specified by ID
@@ -230,7 +446,33 @@
 - Successful Response
    - Status: 200
    - Headers: application/json
-   -Body:
+   - Request Body: none
+- Response Body:
+```json
+[{
+ "id":1,
+  "ownerId":1,
+  "breweryId":1,
+  "createdAt":11-11-2021,
+  "updatedAt":11-11-2021
+},
+{
+ "id":1,
+  "ownerId":1,
+  "breweryId":1,
+  "createdAt":11-11-2021,
+  "updatedAt":11-11-2021
+}
+]
+```
+
+- Error Attempted to find non-existent brewery
+   - Status: 404
+```json
+{
+   "message":"Brewery does not exist"
+}
+```
 
 ## Create a like for a brewery specified by ID
 ### Method: POST
@@ -239,7 +481,31 @@
 - Successful Response
    - Status: 200
    - Headers: application/json
-   -Body:
+   - Request Body: none
+- Response Body
+```json
+{
+ "id":1,
+  "ownerId":1,
+  "breweryId":1,
+  "createdAt":11-11-2021,
+  "updatedAt":11-11-2021
+}
+```
+- Error User Not logged in
+   - status: 403
+```json
+   {
+   "message":"You must be logged in to complete this action"
+   }
+```
+- Error Attempted to post to non-existent brewery
+   - Status: 404
+```json
+{
+   "message":"Brewery does not exist"
+}
+```
 
 ## Delete a like for a brewery specified by ID
 ### Method:  DELETE
@@ -248,7 +514,27 @@
 - Successful Response
    - Status: 200
    - Headers: application/json
-   -Body:
+   -Request Body: none
+- Response Body:
+```json
+{
+   "message":"Successfully deleted"
+}
+```
+- Error User Not logged in
+   - status: 403
+```json
+   {
+   "message":"You must be logged in to complete this action"
+   }
+```
+- Error Attempted to delete like for non-existent brewery
+   - Status: 404
+```json
+{
+   "message":"Brewery does not exist"
+}
+```
 
 # Review Likes
 ## Get all likes for a review specified by ID
@@ -258,7 +544,32 @@
 - Successful Response
    - Status: 200
    - Headers: application/json
-   -Body:
+   -Request Body:
+- Response Body:
+```json
+[{
+ "id":1,
+  "ownerId":1,
+  "reviewId":1,
+  "createdAt":11-11-2021,
+  "updatedAt":11-11-2021
+},
+{
+ "id":2,
+  "ownerId":1,
+  "reviewId":1,
+  "createdAt":11-11-2021,
+  "updatedAt":11-11-2021
+}
+]
+```
+- Error Attempted to find likes for non-existent review
+   - Status: 404
+```json
+{
+   "message":"Brewery does not exist"
+}
+```
 
 ## Create a like for a review specified by ID
 ### Method: POST
@@ -267,7 +578,32 @@
 - Successful Response
    - Status: 200
    - Headers: application/json
-   -Body:
+   -Request Body:
+- Response Body:
+```json
+{
+ "id":1,
+  "ownerId":1,
+  "reviewId":1,
+  "createdAt":11-11-2021,
+  "updatedAt":11-11-2021
+}
+```
+- Error Attempted to post likes for non-existent review
+   - Status: 404
+```json
+{
+   "message":"Brewery does not exist"
+}
+```
+
+- Error User Not logged in
+   - status: 403
+```json
+   {
+   "message":"You must be logged in to complete this action"
+   }
+```
 
 ## Delete a like for a review specified by ID
 ### Method:  DELETE
@@ -276,4 +612,25 @@
 - Successful Response
    - Status: 200
    - Headers: application/json
-   -Body:
+   -Request Body:
+- Response Body:
+```json
+{
+   "message":"successfully deeted"
+}
+```
+- Error Attempted to deletelikes for non-existent review
+   - Status: 404
+```json
+{
+   "message":"Brewery does not exist"
+}
+```
+
+- Error User Not logged in
+   - status: 403
+```json
+   {
+   "message":"You must be logged in to complete this action"
+   }
+```
