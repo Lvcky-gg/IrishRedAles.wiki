@@ -53,7 +53,25 @@
 - Successful Response
    - Status: 200
    - Headers: application/json
-   -Body:
+   -Body:none
+```json
+{
+      "id":1,
+      "ownerId":1
+      "breweryId":1
+      "rating":3,
+      "description": "this place is great!",
+      "createdAt":11-11-2021,
+      "updatedAt":11-11-2021
+}
+```
+- Error
+   - Status:404
+```json
+{
+   "message":"Review does not exist"
+}
+```
 
 
 ## Create a Review
