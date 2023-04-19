@@ -7,6 +7,28 @@
 
 - Successful Response
    - Status: 200
+   - Headers: application/json
+   -Body:
+```
+JSON
+{reviews:[{
+id:1,
+ownerId:1
+breweryId:1
+rating:3,
+description: "this place is great!",
+createdAt:11-11-2021,
+updatedAt:11-11-2021},
+{reviews:[{
+id:2,
+ownerId:1
+breweryId:1
+rating:3,
+description: "this place is great!",
+createdAt:11-11-2021,
+updatedAt:11-11-2021}
+
+]}
 
 
 ## Get a Specific Review
