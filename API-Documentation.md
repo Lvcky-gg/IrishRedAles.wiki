@@ -13,21 +13,21 @@
 { 
  "reviews":
    [{
-      id:1,
-      ownerId:1
-      breweryId:1
-      rating:3,
-      description: "this place is great!",
-      createdAt:11-11-2021,
-      updatedAt:11-11-2021},
+      "id":1,
+      "ownerId":1
+      "breweryId":1
+      "rating":3,
+      "description": "this place is great!",
+      "createdAt":11-11-2021,
+      "updatedAt":11-11-2021},
    {
-      id:2,
-      ownerId:1
-      breweryId:1
-      rating:3,
-      description: "this place is great!",
-      createdAt:11-11-2021,
-      updatedAt:11-11-2021
+      "id":2,
+      "ownerId":1
+      "breweryId":1
+      "rating":3,
+      "description": "this place is great!",
+      "createdAt":11-11-2021,
+      "updatedAt":11-11-2021
    }
 
    ]
