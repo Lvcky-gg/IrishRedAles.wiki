@@ -13,18 +13,18 @@
 * It will take me to the make a brewery page. It will add a title, description, and location here.
 * I don't have to know the location, a geocoding API will handle this =)
 ### As an unauthenticated user I should be able to...
-* I can do nothing
+* if I try to do this I will redirect to login
 ## PUT
 ### As an authenticated user I should be able to...
 * I should be able to edit a brewery only if I made the brewery. There will be a button to edit it on the specific brewery page.
 * It will take me to the edit a brewery page. It will add a title, description, and location here.
 ### As an unauthenticated user I should be able to...
-* I can do nothing
+* I cannot see the component for this if Im not logged in
 ## DELETE
 ### As an authenticated user I should be able to...
 * I should be able to delete a brewery only if I made the brewery. There will be a button to edit it on the specific brewery page.
 ### As an unauthenticated user I should be able to...
-* I can do nothing
+* I cannot see the component for this if Im not logged in
 
 
 # Reviews
@@ -46,17 +46,17 @@
 * I should be able to select 1-5 in stars to create this. 
 * Then I can type in to say what I want about it.
 ### As an unauthenticated user I should be able to...
-* I can do nothing
+* if I try to do this I will redirect to login
 ## PUT
 ### As an authenticated user I should be able to...
-* From the brewery homepage I can edit a review. There will be  a button for it that opens a page.
+* From the brewery homepage I can edit a review. There will be  a button for it that opens a page. I can only see this if I own it
 ### As an unauthenticated user I should be able to...
-* I can do nothing
+* I cannot see the component for this if Im not logged in
 ## DELETE
 ### As an authenticated user I should be able to...
-* From the brewery homepage I can delete a review. There will be  a button for it that deletes.
+* From the brewery homepage I can delete a review. There will be  a button for it that deletes. I can only see this if I own it
 ### As an unauthenticated user I should be able to...
-* I can do nothing
+* I cannot see the component for this if Im not logged in
 
 # Likes
 ## GET
@@ -68,12 +68,12 @@
 ### As an authenticated user I should be able to...
 * I can press a thumbs up to like something. It turns blue. It will tally total likes.
 ### As an unauthenticated user I should be able to...
-* I can do nothing
+* if I try to do this I will redirect to login
 ## DELETE
 ### As an authenticated user I should be able to...
-* I press the like button again. It turns gray. It tallies likes
+* I press the like button again. It turns gray. It tallies likes. I can only see this if I own it
 ### As an unauthenticated user I should be able to...
-* I can do nothing
+* I cannot see the component for this if Im not logged in
 
 # Maps
 ## GET
@@ -83,20 +83,20 @@
 * On the all brewery page there is a map that has arrows. If i press an arrow it brings me to the specific Brewery page
 ## POST
 ### As an authenticated user I should be able to...
-* Upon creating a brewery I can add it to the map
+* Upon creating a brewery I can add it to the map via brewery creation. I can only see this if I own it
 ### As an unauthenticated user I should be able to...
-* I can do nothing
+* if I try to do this I will redirect to login
 
 ## PUT
 ### As an authenticated user I should be able to...
-* I can edit my breweries and their addresses
+* I can edit my breweries and their addresses via brewery edit. I can only see this if I own it
 ### As an unauthenticated user I should be able to...
-* I can do nothing
+* I cannot see the component for this if Im not logged in
 ## DELETE
 ### As an authenticated user I should be able to...
-* I can delete a brewery if I own it, that removes it from the map
+* I can delete a brewery if I own it, that removes it from the map. I can only see this if I own it
 ### As an unauthenticated user I should be able to...
-* I can do nothing
+* I cannot see the component for this if Im not logged in
 
 # Bonuses
 # Comments
@@ -112,12 +112,12 @@
 * I can do nothing
 ## PUT
 ### As an authenticated user I should be able to...
-* I can edit a comment on a review from the brewery page. the button is in the card.
+* I can edit a comment on a review from the brewery page. the button is in the card. I can only see this if I own it
 ### As an unauthenticated user I should be able to...
 * I can do nothing
 ## DELETE
 ### As an authenticated user I should be able to...
-* I can delete a comment on a review from the brewery page. The button is in the card.
+* I can delete a comment on a review from the brewery page. The button is in the card. I can only see this if I own it
 ### As an unauthenticated user I should be able to...
 * I can do nothing
 
