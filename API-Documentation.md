@@ -82,7 +82,25 @@
 - Successful Response
    - Status: 200
    - Headers: application/json
-   -Body:
+   - Request Body:
+```json
+   {
+       "rating":4,
+      "description": "this place is okay"
+   }
+```
+   - Response Body: 
+```json
+{
+      "id":1,
+      "ownerId":1
+      "breweryId":1
+      "rating":4,
+      "description": "this place is okay",
+      "createdAt":11-11-2021,
+      "updatedAt":11-11-2021
+}
+```
 
 ## Edit Review Specified by ID
 ### Method: PUT
