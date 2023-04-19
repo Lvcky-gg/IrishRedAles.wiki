@@ -9,9 +9,9 @@
    - Status: 200
    - Headers: application/json
    -Body:
-```
-JSON
-{ reviews:[{
+```json
+{ 
+ reviews:[{
       id:1,
       ownerId:1
       breweryId:1
@@ -29,14 +29,27 @@ JSON
       updatedAt:11-11-2021
    }
 
-   ]}
+   ]
+}
 ```
+- Error
+   - Status:404
+   - Headers:
+       - Content-Type:application/json
+   -Body:
+```json
+{
+   "message": "No reviews exist"
+}
+```
+
 
 
 ## Get a Specific Review
 ### Method: GET
 - requires authentication: false
 - URL: /api/reviews/:reviewId
+   - 
 
 ## Create a Review
 ### Method: POST
