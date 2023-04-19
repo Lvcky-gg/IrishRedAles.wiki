@@ -96,6 +96,7 @@
 ```json 
  {
  }
+```
 
 ## Delete Review Specified By ID
 ### Method:  DELETE
@@ -115,6 +116,7 @@
    - Status: 200
    - Headers: application/json
    -Request Body: none
+- IMPORTANT Note: ratings is an aggregate of sum of reviews.rating/reviews.rating.length
 - Response Body:
 ```json
 {
