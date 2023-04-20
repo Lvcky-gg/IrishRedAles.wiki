@@ -775,7 +775,7 @@ user's information.
 ## Delete a like for a brewery specified by ID
 ### Method:  DELETE
 - requires authentication: true
-- URL: /api/brewery-likes/:breweryId
+- URL: /api/brewery-likes/:breweryId/:likeId
 - Successful Response
    - Status: 200
    - Headers: application/json
@@ -805,7 +805,7 @@ user's information.
 ## Get all likes for a review specified by ID
 ### Method: GET
 - requires authentication: false
-- URL: /api/review-likes/:breweryId
+- URL: /api/review-likes/:reviewId
 - Successful Response
    - Status: 200
    - Headers: application/json
@@ -839,7 +839,7 @@ user's information.
 ## Create a like for a review specified by ID
 ### Method: POST
 - requires authentication: true
-- URL: /api/review-likes/:breweryId
+- URL: /api/review-likes/:reviewId
 - Successful Response
    - Status: 200
    - Headers: application/json
@@ -873,7 +873,7 @@ user's information.
 ## Delete a like for a review specified by ID
 ### Method:  DELETE
 - requires authentication: true
-- URL: /api/review-likes/:breweryId
+- URL: /api/review-likes/:reviewId/:likeId
 - Successful Response
    - Status: 200
    - Headers: application/json
