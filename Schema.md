@@ -3,23 +3,23 @@ https://dbdiagram.io/d/643f4e7b6b31947051d2def1
 ```
 table user {
   id int
-  firstName string
-  lastName string
-  userName string
-  email string
-  password string
+  firstName varchar
+  lastName varchar
+  userName varchar
+  email varchar
+  password varchar
   createdAt timestamp
   updatedAt timestamp
 }
 table brewery {
   id int
   ownerId int
-  name string
-  description string
-  addressLineOne string
-  zip string
-  state string
-  country string
+  name varchar
+  description varchar
+  addressLineOne varchar
+  zip varchar
+  state varchar
+  country varchar
   lat decimal
   lng decimal
   rating int
@@ -31,7 +31,7 @@ table review {
   ownerId int
   breweryId int
   rating int
-  description string
+  description varchar
   createdAt timestamp
   updatedAt timestamp
 }
