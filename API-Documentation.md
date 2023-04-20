@@ -264,10 +264,10 @@ user's information.
 
 
 # REVIEWS
-## Get all Reviews
+## Get all Reviews for a brewery
 ### Method: GET
 - requires authentication: false
-- URL: /api/reviews
+- URL: /api/breweries/:breweryId/reviews
 - Body: none
 
 - Successful Response
@@ -343,7 +343,7 @@ user's information.
 ## Create a Review
 ### Method: POST
 - requires authentication: true
-- URL /api/reviews
+- URL /api/breweries/:breweryId/reviews
 - Successful Response
    - Status: 200
    - Headers: application/json
@@ -470,8 +470,8 @@ user's information.
       "name":"Earth Rider",
       "description":"Wisconsin's Best",
       "addressLineOne":"111 example rd",
+      "state":"Minnesota",
       "zip":"55811",
-      "state":"Minnestota",
       "country":"United States",
       "rating":4,
       "lat":-77.777,
