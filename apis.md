@@ -93,4 +93,25 @@ const handleEditorSubmit = async (e, { details }) => {
       </div>
     </div>
 ```
+- I used AWS S3 to handle photo upload
+```
+router.post(
+  "/:breweryId",
+  singleMulterUpload("image"),
+  // singlePublicFileUpload("image"),
+  requireAuth,
+  async (req, res) => {
+    const { breweryId } = req.params;
+    const userId = req.user.id;
+    const imgUpload = await singlePublicFileUpload(req.file);
+    const img = await Photo.create({
+      breweryId: +breweryId,
+      userId: +userId,
+      URL: imgUpload,
+    });
+    res.status(200);
+    res.json(img);
+  }
+);
+```
 
