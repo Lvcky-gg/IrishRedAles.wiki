@@ -881,7 +881,7 @@ user's information.
 - Response Body:
 ```json
 {
-   "message":"successfully deeted"
+   "message":"successfully deleted"
 }
 ```
 - Error Attempted to deletelikes for non-existent review
@@ -898,4 +898,51 @@ user's information.
    {
    "message":"You must be logged in to complete this action"
    }
+```
+
+# Brews
+## Get all Brews from a Brewery
+### Method:  DELETE
+- requires authentication: false
+- URL: /api/:breweryId
+- Successful Response
+   - Status: 200
+   - Headers: application/json
+   -Request Body:
+- Response Body:
+```json
+{
+   [
+
+        {
+          breweryId:1,
+          name:"Sample Beer One",
+          price:6.45,
+          userId:1
+        },
+        {
+          breweryId:1,
+          name:"Sample Beer Two",
+          price:6.25,
+          userId:1
+        },
+        {
+          breweryId:1,
+          name:"Sample Beer Three",
+          price:6.75,
+          userId:1
+        },
+
+      ]
+}
+```
+
+
+
+- Error No brews exist
+   - Status: 404
+```json
+{
+   "message":"There are no beers at this location."
+}
 ```
