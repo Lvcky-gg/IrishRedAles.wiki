@@ -912,9 +912,9 @@ user's information.
 - Response Body:
 ```json
 {
-   [
+   
 
-        {
+        
           breweryId:1,
           name:"Sample Beer One",
           price:6.45,
@@ -931,9 +931,9 @@ user's information.
           name:"Sample Beer Three",
           price:6.75,
           userId:1
-        },
+        
 
-      ]
+      
 }
 ```
 
