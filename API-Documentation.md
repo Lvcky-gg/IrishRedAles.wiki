@@ -915,22 +915,22 @@ user's information.
    
 
         
-          breweryId:1,
-          name:"Sample Beer One",
-          price:6.45,
-          userId:1
+          "breweryId":1,
+          "name":"Sample Beer One",
+          "price":6.45,
+          "userId":1
         },
         {
-          breweryId:1,
-          name:"Sample Beer Two",
-          price:6.25,
-          userId:1
+          "breweryId":1,
+          "name":"Sample Beer Two",
+          "price":6.25,
+          "userId":1
         },
         {
-          breweryId:1,
-          name:"Sample Beer Three",
-          price:6.75,
-          userId:1
+          "breweryId":1,
+          "name":"Sample Beer Three",
+          "price":6.75,
+          "userId":1
         
 
       
